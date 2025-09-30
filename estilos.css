@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --color1: #05AFF2;
+    --color2: #F25F29;
+    --color3: #0477BF;
+    --color4: #6BA614;
+
+}
+body{
+    background-image: url(img/fondo\ \(2\).jpg);
+    
+}
+#contenedor{
+    width: 90%;
+    margin: 25px auto;
+}
+#cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+    padding: 10px;
+}
+#logo{
+    height: 150px;
+    width: 150px;
+    border-radius: 75px;
+
+}
+#curso{
+    color: var(--color1);
+    text-shadow: gray;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    box-shadow: 15px 10px 15px;
+
+}
+hr{
+    border: none;
+    height: 2px;
+    background-color: #ccc;
+    margin: 20px 0;
+
+}
+#nombre{
+    background-color: white;
+    text-align: center;
+    font-size: 14px;
+    width: fit-content;
+    margin-left: auto;
+    padding: 5px;
+    font-style: italic
+    
+}
+#descripcion{
+    padding: 30px 0;
+    font-style: italic
+
+
+}
+h2{
+    font-weight: bold;
+    text-decoration: underline;
+    padding: 20px 0;
+    font-style: italic
+
+}
+#definicion{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px; /*funciona para distribuir el mmismo espacio*/
+    margin: 20px 0;
+    padding: 5px;
+    border: 1px solid;
+
+}
+.lenguaje{
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+
+}
+.lenguaje h3{
+    padding: 15px;
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+
+
+}
+.lenguaje p{
+    margin-bottom: 15px;
+
+}
+.lenguaje img{
+    padding-top: 50px;
+    width: 90%;
+    max-width: 100px;
+    margin: auto;
+    display: block;
+
+}
+#analogias{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px; /*funciona para distribuir el mmismo espacio*/
+    margin: 20px 0;
+    padding: 5px;
+    border: 1px solid;
+
+}
+.hogar{
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+}
+.hogar h3{
+    padding: 15px;
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+.hogar p{
+    padding: 35px;
+
+}
+#casa{
+    max-width: 600px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 15px 10px 15px;
+
+}
+#pie{
+    margin-top: 30px;
+
+}
+#pie p{
+    text-align: center;
+    background-color: whitesmoke;
+    padding: 20px;
+    font-style: italic;
+    box-shadow: 10px 10px 15px;
+
+}
